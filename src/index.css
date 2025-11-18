@@ -1,0 +1,105 @@
+@import url('https://fonts.googleapis.com/css2?family=Lobster&family=Outfit:wght@100..900&family=Pinyon+Script&display=swap');
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Outfit', sans-serif;
+}
+body{
+  background-color: #0a0a3b;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+}
+.todo-container{
+  background-color: #fff;
+  padding: 30px;
+  border-radius: 10px;
+  box-shadow: 0 0 10px rgba(0,0,0,0.1);
+  width: 400px;
+}
+.title{
+  text-align: center;
+  font-size: 2.5rem;
+  color: #333;
+  margin-bottom: 20px;
+}
+.fun{
+  display: flex;
+  gap: 10px;
+  align-items: center;
+  justify-content: center;
+}
+.input{
+  flex: 1;
+  padding: 10px;
+  border: 2px solid #ddd;
+  border-radius: 5px;
+  font-size: 1rem;
+}
+.add-btn{
+  padding: 10px 15px;
+  background-color: #0a0a3b;
+  color: #fff;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+  font-size: 1.2rem;
+}
+.input:focus{
+  outline: none;
+  border-color: #0a0a3b;
+  transition: .5s ease;
+}
+.list{
+  list-style: none;
+  margin-top: 20px;
+  text-align: left;
+}
+.list-item{
+  display: flex;
+  align-items: center;
+  padding: 10px;
+  border-bottom: 1px solid #ddd;
+  font-size: 1.1rem;
+  border: 1px solid #eee;
+  border-radius: 5px;
+  margin-bottom: 10px;
+  position: relative;
+  color: #0a0a3b;
+}
+.list-item:nth-child(odd){
+  background-color: #f9f9f9;
+}
+.list-item::before{
+  position: absolute;
+  content: '';
+  width: 5px;
+  height: 100%;
+  left: 0;
+  top: 0;
+  border-radius: 5px 0 0 5px;
+  background-color: #0a0a3b;
+}
+.delete-btn{
+  border: none;
+  background-color: transparent;
+  cursor: pointer;
+  padding: 5px 10px;
+  margin-left: auto;
+}
+svg{
+  width: 20px;
+  height: 20px;
+ 
+}
+
+.edit-btn{
+  border: none;
+  background-color: transparent;
+  cursor: pointer;
+  padding: 5px 10px;
+  margin-right: 10px;
+  
+}
